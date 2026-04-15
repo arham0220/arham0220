@@ -1,71 +1,65 @@
-<h1 align="center">Hi 👋, I'm Arham Rizwan</h1>
-<h3 align="center">🚀 SEO Specialist | 5+ Years Experience</h3>
+# Hi, I'm Arham Rizwan 👋
+
+🚀 **SEO Specialist | AI-Powered Optimization Expert**
+
+I help businesses grow their organic traffic and improve search rankings using data-driven SEO strategies, technical optimization, and smart content planning.
 
 ---
 
-### 👨‍💻 About Me
-- 🔥 SEO Specialist with **5+ years of experience**
-- 📈 Expert in **On-Page, Off-Page & Technical SEO**
-- 🤖 Skilled in **AI SEO, GEO & AEO**
-- 🔍 Advanced **Keyword Research & Competitor Analysis**
-- 🌐 Helping businesses rank on Google
+## 🔧 Skills & Expertise
+
+- 🔍 Keyword Research & Competitor Analysis  
+- 📈 On-Page SEO Optimization  
+- ⚙️ Technical SEO (Speed, Indexing, Crawlability)  
+- 🔗 Off-Page SEO & Link Building  
+- 🗺️ Local SEO & Google Business Profile Optimization  
+- 🤖 AI-Powered SEO Strategies  
+- 🧠 SEO Audits & Reporting  
 
 ---
 
-### 🛠️ My Skills
+## 🛠️ Tools I Use
 
-#### 🔎 SEO Expertise
-<p>
-  <img src="https://img.shields.io/badge/On--Page%20SEO-blue?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Off--Page%20SEO-green?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Technical%20SEO-orange?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Keyword%20Research-yellow?style=for-the-badge"/>
-</p>
-
-#### 🤖 AI SEO & Advanced
-<p>
-  <img src="https://img.shields.io/badge/AI%20SEO-black?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/GEO-purple?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/AEO-red?style=for-the-badge"/>
-</p>
+- SEMrush  
+- Ahrefs  
+- Google Search Console  
+- Google Analytics  
+- Screaming Frog  
+- Surfer SEO  
+- ChatGPT & AI Tools  
 
 ---
 
-### 🧰 Tools I Use
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg" width="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/chrome/chrome-original.svg" width="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/wordpress/wordpress-plain.svg" width="40"/>
-  <img src="https://img.icons8.com/color/48/000000/google-analytics.png" width="40"/>
-  <img src="https://img.icons8.com/color/48/000000/search.png" width="40"/>
-</p>
+## 📂 Featured Projects
+
+### 🔹 Website SEO Optimization
+- Improved website ranking with on-page & technical SEO  
+- Increased organic traffic through keyword targeting  
+
+### 🔹 Backlink Audit & Toxic Link Removal
+- Conducted backlink audit using SEMrush  
+- Identified and removed toxic links  
+
+### 🔹 WordPress Speed Optimization
+- Optimized website loading speed  
+- Improved Core Web Vitals performance  
 
 ---
 
-### 📊 My Work Focus
-- ✅ Website Audit & Optimization  
-- ✅ Google Ranking Improvement  
-- ✅ Backlink Strategy  
-- ✅ Technical Issue Fixing  
-- ✅ Content Optimization  
+## 📊 What I Focus On
+
+✔️ Increasing organic traffic  
+✔️ Improving search engine rankings  
+✔️ Enhancing website performance  
+✔️ Delivering measurable SEO results  
 
 ---
 
-### 🌍 Connect With Me
-<p>
-  <a href="#"><img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin"></a>
-  <a href="#"><img src="https://img.shields.io/badge/Fiverr-green?style=for-the-badge&logo=fiverr"></a>
-  <a href="#"><img src="https://img.shields.io/badge/Upwork-lightgreen?style=for-the-badge&logo=upwork"></a>
-</p>
+## 📫 Let's Connect
+
+- 💼 Upwork: https://www.upwork.com/freelancers/~015507fd77b3aa3236  
+- 📧 Email: arhamrizwan0220@gmail.com  
 
 ---
 
-### 📈 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=radical" />
-</p>
-
----
-
-### 🔥 Quote
-> "SEO is not about ranking, it's about growing your business 🚀"
+⭐ *Always learning, optimizing, and growing in the SEO world.*
